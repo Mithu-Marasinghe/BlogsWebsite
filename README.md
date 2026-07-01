@@ -10,15 +10,15 @@ Currently not deployed.
 
 Once the website is hosted, you will be directed to the blog search page. This provides search/filter functionality to browse through all available blogs. You do not have to be registered!
 
-![Blog Search](image.png)
+![Blog Search](readmeImages/image.png)
 
 You can register and log in to identify yourself as a user, allowing you to react and comment on other users blogs!
 
-![alt text](image-2.png)
+![Register Form](readmeImages/image-2.png)
 
 The default blog page allows you to react and comment to other users or your own blog. You can also see a list of related blogs at the bottom of the page with their respective authors and creation dates.
 
-![alt text](image-3.png)
+![Default Blog Page](readmeImages/image-3.png)
 
 # Backend
 
